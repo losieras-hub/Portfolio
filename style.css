@@ -121,15 +121,14 @@ section {
 @media (min-width: 600px) {
     #projects {
         display: grid;
-        grid-template-columns: repeat(2,1fr);
-        grid-template-rows: repeat(2, minmax(100px, auto));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1em;
         background: var(--section-bg);
         padding: 25px;
     }
 
     #projects h2 {
-        grid-column: span 2 / span 2;
+        grid-column: span 2;
     }
 }
 
@@ -139,29 +138,26 @@ section {
     }
 
     #projects {
-        display: grid;
-        grid-template-columns: repeat(2,1fr);
-        grid-template-rows: repeat(2, minmax(100px, auto));
-        gap: 1em;
-        background: var(--section-bg);
-        padding: 25px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     #projects h2 {
-        grid-column: span 3 / span 3;
+        grid-column: span 3;
     }
 }
 
 #projects article {
-    margin: 20px;
+    margin: 0;
     padding: 20px;
     background: var(--article-bg);
     border-left: 5px solid red;
 }
 
 article img {
+    width: 100%;
     max-width: 100%;
     height: auto;
+    display: block;
     border-radius: 15px;
 }
 
@@ -193,7 +189,8 @@ footer a {
 footer p {
     margin-bottom: 0;
 }
-/* "Please create a visual for my dark mode toggle button" */
+
+/* Please create a visual for my dark mode toggle button */
 #theme-toggle {
     background: #333333;
     color: white;
@@ -209,4 +206,9 @@ footer p {
 
 body, section, article, nav, blockquote {
     transition: background-color 0.3s, color 0.3s;
+}
+.sketches img {
+    width: 45%;
+    height: auto;
+    display: inline-block;
 }
